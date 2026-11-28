@@ -10,7 +10,7 @@
   <a href="https://instagram.com/alphaanany"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://linkedin.com/in/mishra-anany"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:masteranany29@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=masteranany23&style=for-the-badge&color=6d28d9&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=mrvini-exe&style=for-the-badge&color=6d28d9&label=Profile+Views" />
 </p>
 
 </div>
@@ -126,19 +126,19 @@ Exploring how to compress and deploy neural networks efficiently on resource-con
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=masteranany23&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=masteranany23&layout=compact&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=mrvini-exe&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrvini-exe&layout=compact&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=masteranany23&theme=radical&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=mrvini-exe&theme=radical&hide_border=true" />
 
 </div>
 
 ### 🏆 Trophies
 
 <div align="center">
-<img src="https://github-trophies.vercel.app/?username=masteranany23&theme=radical&no-frame=true&margin-w=6&row=1" />
+<img src="https://github-trophies.vercel.app/?username=mrvini-exe&theme=radical&no-frame=true&margin-w=6&row=1" />
 </div>
 
 ---
