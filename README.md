@@ -1,156 +1,314 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312e81,100:047857&height=190&section=header&text=Anany%20Mishra&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Robotics%20%26%20Edge%20Computing&descAlignY=63&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:111827,50:312e81,100:047857&amp;height=210&amp;section=header&amp;text=ANANY%20MISHRA&amp;fontSize=52&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%2FML%20ENGINEERING%20%20%7C%20%20AGENTIC%20SYSTEMS%20%20%7C%20%20ROBOTICS&amp;descAlignY=62&amp;descSize=15" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com/">
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1200&color=059669&center=true&vCenter=true&width=750&lines=Engineering+Intelligent+Systems.;Exploring+AI+Beyond+the+Cloud.;From+Machine+Learning+to+Physical+Robotics.;Researching.+Building.+Deploying." />
+<br>
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=34D399&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Building+Intelligent+Systems.;Exploring+AI+Beyond+the+Cloud.;Connecting+Software%2C+Intelligence+%26+Hardware.;Researching.+Engineering.+Deploying." />
+
+<br><br>
+
+<a href="https://linkedin.com/in/mishra-anany">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
+</a>
+<a href="https://instagram.com/alphaanany">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" />
+</a>
+<a href="mailto:masteranany29@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" />
 </a>
 
-<p>
-<a href="https://instagram.com/alphaanany"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://linkedin.com/in/mishra-anany"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:masteranany29@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=mrvini-exe&style=for-the-badge&color=6d28d9&label=Profile+Views" />
-</p>
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=mrvini-exe&amp;style=flat-square&amp;color=047857&amp;label=PROFILE+VIEWS" />
 
 </div>
 
 ---
-
-### 🧭 About Me
-
-I'm an Electronics and Communication Engineering student at **National Institute of Technology Delhi**, passionate about Artificial Intelligence, Machine Learning, Robotics, and intelligent computing systems.
-
-I enjoy working at the intersection of software and hardware — developing intelligent applications, designing AI-driven automation systems, and exploring how machine learning can be deployed on real-world devices.
-
-- 🔭 **Currently working on:** AI automation, intelligent software systems, and practical AI/ML applications.
-- 🧠 **Exploring:** Deep Learning, LLMs, RAG architectures, agentic AI, and neural network optimization.
-- 🤖 **Robotics:** ROS 2, Gazebo, computer vision, autonomous systems, and embedded AI.
-- 🌱 **Currently learning:** Advanced DSA, C++, system design, and AI model deployment.
-- ⚙️ **Interested in:** Edge AI, model optimization, ONNX, and resource-constrained inference.
-- 🤝 **Open to:** AI/ML internships, research opportunities, robotics collaborations, and open-source contributions.
-
----
-
-### 🎓 Education
-
-**National Institute of Technology Delhi**
-
-Bachelor of Technology — Electronics and Communication Engineering
-
----
-
-### 🛠️ Technical Skills
 
 <div align="center">
 
-**Programming Languages**
+### ABOUT ME
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,kotlin" />
+*Curiosity-driven engineer. Interested in building technology that interacts with the real world.*
 
-**AI / Machine Learning / Deep Learning**
+</div>
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
+I'm an **Electronics and Communication Engineering student at National Institute of Technology Delhi**, passionate about Artificial Intelligence, Machine Learning, Robotics, and intelligent computing systems.
+
+I enjoy working at the intersection of software and hardware — from developing intelligent applications and AI-driven automation to exploring machine learning deployment on resource-constrained devices.
+
+- 🎓 **Education:** B.Tech in Electronics and Communication Engineering, NIT Delhi.
+- 🧠 **AI/ML:** Machine Learning, Deep Learning, Computer Vision, and Generative AI.
+- ⚡ **Agentic Systems:** LLM applications, RAG architectures, memory systems, and intelligent automation.
+- 🤖 **Robotics:** ROS 2, Gazebo, autonomous systems, and embedded intelligence.
+- 📱 **Development:** Python, C++, Kotlin, Android, and backend engineering.
+- 🔬 **Interests:** Edge AI, model optimization, real-world AI deployment, and research.
+- 🤝 **Open to:** Engineering internships, research collaborations, and open-source contributions.
+
+---
+
+<div align="center">
+
+### TECHNICAL ARSENAL
+
+<sub>Languages • Intelligence • Infrastructure • Hardware</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 / Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,kotlin&amp;theme=dark" />
+
+**02 / Machine Learning & Deep Learning**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&amp;theme=dark" />
+
 <br>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white" />
-<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
 
-**Generative AI & Agentic Systems**
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&amp;logo=yolo&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&amp;logo=onnx&amp;logoColor=white" />
 
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG_Architectures-047857?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI_Agents-6D28D9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
+**03 / Data Science & MLOps**
 
-**Data Science & MLOps**
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&amp;logo=mlflow&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/DagsHub-FC6D26?style=flat-square&amp;logo=dagshub&amp;logoColor=white" />
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white" />
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
-<img src="https://img.shields.io/badge/DagsHub-FF4B4B?style=for-the-badge&logo=dagshub&logoColor=white" />
+</td>
+<td width="50%" valign="top">
 
-**Backend & Databases**
+**04 / Generative AI & Agentic Systems**
 
-<img src="https://skillicons.dev/icons?i=fastapi,mongodb,sqlite,postgres,mysql" />
-<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLM_Applications-412991?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-047857?style=flat-square" />
+<img src="https://img.shields.io/badge/AI_Agents-6D28D9?style=flat-square" />
+<img src="https://img.shields.io/badge/AI_Automation-2563EB?style=flat-square" />
 
-**Robotics & Edge Computing**
+**05 / Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=ros,raspberrypi,arduino" />
-<br>
-<img src="https://img.shields.io/badge/Jetson_Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-<img src="https://img.shields.io/badge/Gazebo-7F3FBF?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=fastapi,mongodb,sqlite,postgres&amp;theme=dark" />
 
-**Mobile Development & Development Tools**
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square" />
+<img src="https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square&amp;logo=amazons3&amp;logoColor=white" />
 
-<img src="https://skillicons.dev/icons?i=androidstudio,git,github,docker,linux,vscode" />
-<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+**06 / Robotics & Edge Computing**
+
+<img src="https://skillicons.dev/icons?i=ros,raspberrypi,arduino&amp;theme=dark" />
+
+<img src="https://img.shields.io/badge/Jetson_Nano-76B900?style=flat-square&amp;logo=nvidia&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&amp;logo=espressif&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Gazebo-7F3FBF?style=flat-square" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**07 / Mobile Development & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=androidstudio,git,github,docker,linux,vscode&amp;theme=dark" />
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white" />
 
 </div>
 
 ---
 
-### 💼 Experience
+<div align="center">
 
-**Software Engineering Intern | AI Automation & E-commerce Systems**
+### PROFESSIONAL EXPERIENCE
 
-*NEXT LEVEL DECOR · October 2026 – Present*
+<sub>Engineering • Research • Industry</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="70%" valign="top">
+
+**Software Engineering Intern**
+
+**NEXT LEVEL DECOR** · AI Automation & E-commerce Systems
+
+</td>
+<td width="30%" align="right" valign="top">
+
+`OCT 2026 – PRESENT`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
 - Developing Python-based automation pipelines and AI-driven workflows.
-- Working on AI agents, data validation, and e-commerce automation systems.
+- Building AI agents, data validators, and e-commerce automation components.
 - Contributing to AI-powered product visualization workflows.
-- Participating in code reviews, integration, and deployment releases.
+- Working with code reviews, integrations, and deployment releases.
 
-**Summer Research Intern | IIT (BHU), Varanasi**
+</td>
+</tr>
+<tr>
+<td width="70%" valign="top">
 
-*May 2026 – August 2026*
+**Summer Research Intern**
 
-- Worked on agricultural AI, crop simulation, and digital twin research.
-- Explored predictive modelling, crop monitoring, and resource optimization.
-- Investigated machine learning approaches for agricultural decision support.
+**IIT (BHU), Varanasi** · Agricultural AI & Digital Twin Research
 
-**Industrial Trainee | PHN Technology**
+</td>
+<td width="30%" align="right" valign="top">
 
-- Completed a 45-day industrial training program focused on software and technology.
+`MAY – AUG 2026`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+- Worked on crop simulation, monitoring, and predictive agricultural modelling.
+- Explored growth forecasting, yield prediction, and resource optimization.
+- Investigated data-driven approaches for agricultural decision support.
+
+</td>
+</tr>
+<tr>
+<td width="70%" valign="top">
+
+**Industrial Trainee**
+
+**PHN Technology**
+
+</td>
+<td width="30%" align="right" valign="top">
+
+`45 DAYS`
+
+</td>
+</tr>
+</table>
 
 ---
-
-### 🏆 Leadership & Achievements
-
-- **General Secretary — Kinetic Robotics Club, NIT Delhi:** Leading technical initiatives, robotics activities, and collaborative engineering events.
-- **India Innovates 2026 — Grand Finale:** Recognized for an AI-based waste detection solution; presented to MCD officials.
-- **KIET Ghaziabad Hackathon — Top 10 Finalist.**
-- Organized and contributed to technical events, including hackathons, ideathons, robo races, and robo soccer.
-
----
-
-### 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=mrvini-exe&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrvini-exe&layout=compact&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
+### LEADERSHIP & RECOGNITION
+
+</div>
+
+<table>
+<tr>
+<td width="55">
+
+🤖
+
+</td>
+<td>
+
+**General Secretary — Kinetic Robotics Club, NIT Delhi**
+
+Leading technical initiatives, robotics activities, and collaborative engineering events.
+
+</td>
+</tr>
+<tr>
+<td>
+
+🏆
+
+</td>
+<td>
+
+**India Innovates 2026 — Grand Finale**
+
+Participated with an AI-based waste detection solution; presented to MCD officials.
+
+</td>
+</tr>
+<tr>
+<td>
+
+🥇
+
+</td>
+<td>
+
+**KIET Ghaziabad Hackathon — Top 10 Finalist**
+
+</td>
+</tr>
+<tr>
+<td>
+
+⚙️
+
+</td>
+<td>
+
+**Technical Event Organization**
+
+Contributed to hackathons, ideathons, robo races, and robo soccer through robotics-club activities.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### GITHUB ACTIVITY
+
+<sub>A glimpse into my development journey</sub>
+
+<br><br>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrvini-exe&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrvini-exe&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" />
+
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=mrvini-exe&amp;theme=tokyonight&amp;hide_border=true" />
+
+<br><br>
+
+<img width="90%" src="https://github-profile-trophy.vercel.app/?username=mrvini-exe&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=6&amp;row=1" />
+
+</div>
+
+---
+
+<div align="center">
+
+### LET'S BUILD SOMETHING MEANINGFUL
+
+*Always interested in challenging engineering problems and ideas worth exploring.*
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=mrvini-exe&theme=radical&hide_border=true" />
+<a href="mailto:masteranany29@gmail.com">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-047857?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" />
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/AI_&_ML-312E81?style=flat-square" />
+<img src="https://img.shields.io/badge/Agentic_AI-047857?style=flat-square" />
+<img src="https://img.shields.io/badge/Robotics-0D9488?style=flat-square" />
+<img src="https://img.shields.io/badge/Edge_Computing-2563EB?style=flat-square" />
+
+<br><br>
+
+<sub>Building at the intersection of intelligence, engineering, and the real world.</sub>
 
 </div>
 
-### 🏅 GitHub Trophies
-
-<div align="center">
-<img src="https://github-trophies.vercel.app/?username=mrvini-exe&theme=radical&no-frame=true&margin-w=6&row=1" />
-</div>
-
----
-
-### 🤝 Let's Connect
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Artificial_Intelligence-6d28d9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Machine_Learning-047857?style=for-the-badge
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:047857,50:312e81,100:111827&amp;height=90&amp;section=footer" width="100%" />
