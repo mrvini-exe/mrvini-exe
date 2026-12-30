@@ -263,26 +263,32 @@ Contributed to hackathons, ideathons, robo races, and robo soccer through roboti
 
 ---
 
+---
+
 <div align="center">
 
-### GITHUB ACTIVITY
+### 📊 GITHUB ACTIVITY
 
-<sub>A glimpse into my development journey</sub>
-
-<br><br>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrvini-exe&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrvini-exe&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" />
+<sub>Code, consistency & development statistics</sub>
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=mrvini-exe&amp;theme=tokyonight&amp;hide_border=true" />
+<a href="https://github.com/mrvini-exe">
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=mrvini-exe&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub Statistics" />
+</a>
+<a href="https://github-stats-extended.vercel.app/">
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrvini-exe&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most Used Languages" />
+</a>
 
 <br><br>
 
-<img width="90%" src="https://github-profile-trophy.vercel.app/?username=mrvini-exe&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=6&amp;row=1" />
+<a href="https://github.com/mrvini-exe">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+</a>
 
 </div>
+
+---
 
 ---
 
