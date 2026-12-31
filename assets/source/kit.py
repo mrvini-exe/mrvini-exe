@@ -1,18 +1,16 @@
 """Drawing kit: outlined text, panels, keyframes. Everything stays inside six colours."""
-import re, math, pathlib
-from fontTools.ttLib import TTFont
-from fontTools.varLib import instancer
-from fontTools.pens.svgPathPen import SVGPathPen
+import re, math, json, pathlib
 HERE=pathlib.Path(__file__).parent
 NAVY,INDIGO,VIOLET,GREEN,MINT,TEXT='#0B1020','#312E81','#818CF8','#047857','#34D399','#CBD5E1'
+GLYPHS=HERE/'glyphs.json'
 class Face:
-    def __init__(s,key,file,w):
-        s.key=key; f=instancer.instantiateVariableFont(TTFont(HERE/'fonts'/file),{'wght':w})
-        s.gs=f.getGlyphSet(); s.cmap=f.getBestCmap(); s.upm=f['head'].unitsPerEm; s.hmtx=f['hmtx']
-    def width(s,t,size,track=0): return sum(s.hmtx[s.cmap[ord(c)]][0] for c in t)*size/s.upm+track*(len(t)-1)
-    def path(s,c):
-        p=SVGPathPen(s.gs,lambda v:str(round(v))); s.gs[s.cmap[ord(c)]].draw(p); return p.getCommands()
-D=Face('d','Unbounded.ttf',800); H=Face('h','Unbounded.ttf',600); B=Face('b','Sora.ttf',400); M=Face('m','JetBrainsMono.ttf',500); BB=Face('bb','Sora.ttf',600)
+    """Letter outlines, read from glyphs.json so the daily stats job needs no fonts. glyphs.py rebuilds that file."""
+    data=json.loads(GLYPHS.read_text())
+    def __init__(s,key):
+        s.key=key; f=s.data[key]; s.upm=f['upm']; s.g=f['g']; s.cmap={ord(c):c for c in s.g}; s.hmtx={c:v for c,v in s.g.items()}
+    def width(s,t,size,track=0): return sum(s.g[c][0] for c in t)*size/s.upm+track*(len(t)-1)
+    def path(s,c): return s.g[c][1]
+D,H,B,M,BB=(Face(k) for k in ('d','h','b','m','bb'))
 
 class Svg:
     def __init__(s,w,h,title,desc=''):

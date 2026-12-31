@@ -9,5 +9,6 @@ base=https://raw.githubusercontent.com/google/fonts/main/ofl
 [ -f fonts/Sora.ttf ] || curl -sfg "$base/sora/Sora%5Bwght%5D.ttf" -o fonts/Sora.ttf
 [ -f fonts/JetBrainsMono.ttf ] || curl -sfg "$base/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf" -o fonts/JetBrainsMono.ttf
 [ -d npm/node_modules/simple-icons ] || npm install --prefix npm --no-audit --no-fund --ignore-scripts simple-icons
+python3 glyphs.py
 python3 make.py ..
 python3 readme.py ../../README.md

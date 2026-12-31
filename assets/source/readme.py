@@ -1,6 +1,5 @@
 import sys,re,html,pathlib,hero,cards,extras
-G='https://github.com/mrvini-exe/'; ST='https://github-stats-extended.vercel.app/api'; RAW='https://raw.githubusercontent.com/mrvini-exe/mrvini-exe/output'
-Q='bg_color=0B1020&title_color=34D399&icon_color=818CF8&text_color=CBD5E1&border_color=312E81&border_radius=14'
+G='https://github.com/mrvini-exe/'; RAW='https://raw.githubusercontent.com/mrvini-exe/mrvini-exe/output'
 e=lambda t:html.escape(t,quote=True)
 def head(k,t): return f'''<h3 align="center">
 <picture>
@@ -36,8 +35,14 @@ md='\n\n'.join([
  +'\n'+job('gears','Industrial Trainee, PHN Technology','45 days',''),'<br>',
  head('highlights','Highlights'), row(f'<img src="./assets/highlight-{k}.svg" width="266" alt="{e(f"{v[2]}: {v[1]}. {v[3]}")}" />' for k,v in extras.HI.items()),'<br>',
  head('activity','GitHub activity'),
- row([f'<a href="https://github.com/mrvini-exe"><img height="190" src="{ST}?username=mrvini-exe&show_icons=true&include_all_commits=true&hide_rank=true&{Q}" alt="GitHub stats: stars, commits, pull requests, issues, and contributions" /></a>',
-      f'<a href="https://github.com/mrvini-exe?tab=repositories"><img height="190" src="{ST}/top-langs/?username=mrvini-exe&layout=compact&langs_count=8&{Q}" alt="Most used languages" /></a>']),
+ f'''<p align="center">
+<a href="https://github.com/mrvini-exe">
+<picture>
+  <source media="(max-width: 700px)" srcset="{RAW}/stats-phone.svg" />
+  <img width="812" src="{RAW}/stats.svg" alt="My GitHub activity: contributions, commits, stars, pull requests, issues, and most used languages" />
+</picture>
+</a>
+</p>''',
  f'''<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="{RAW}/snake-dark.svg" />

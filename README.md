@@ -117,8 +117,12 @@ Right now I'm building AI agents and automation pipelines at **Next Level Decor*
 </h3>
 
 <p align="center">
-<a href="https://github.com/mrvini-exe"><img height="190" src="https://github-stats-extended.vercel.app/api?username=mrvini-exe&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0B1020&title_color=34D399&icon_color=818CF8&text_color=CBD5E1&border_color=312E81&border_radius=14" alt="GitHub stats: stars, commits, pull requests, issues, and contributions" /></a>
-<a href="https://github.com/mrvini-exe?tab=repositories"><img height="190" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrvini-exe&layout=compact&langs_count=8&bg_color=0B1020&title_color=34D399&icon_color=818CF8&text_color=CBD5E1&border_color=312E81&border_radius=14" alt="Most used languages" /></a>
+<a href="https://github.com/mrvini-exe">
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mrvini-exe/mrvini-exe/output/stats-phone.svg" />
+  <img width="812" src="https://raw.githubusercontent.com/mrvini-exe/mrvini-exe/output/stats.svg" alt="My GitHub activity: contributions, commits, stars, pull requests, issues, and most used languages" />
+</picture>
+</a>
 </p>
 
 <p align="center">
