@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 104" width="104" height="104" role="img" aria-labelledby="t">
+<title id="t">A shopping bag with a tick</title>
+<defs><clipPath id="card"><rect x="4" y="4" width="96" height="96" rx="24"/></clipPath><radialGradient id="gl0"><stop offset="0" stop-color="#312E81" stop-opacity="1"/><stop offset="1" stop-color="#312E81" stop-opacity="0"/></radialGradient></defs>
+<style>@keyframes tick{0%{stroke-dashoffset:0}70%{stroke-dashoffset:0}72%{stroke-dashoffset:30}82%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse{display:none}}</style>
+<rect x="4" y="4" width="96" height="96" rx="24" fill="#0B1020"/>
+<g clip-path="url(#card)">
+<circle cx="52" cy="40" r="60" fill="url(#gl0)"/>
+<g transform="translate(52 52)"><path d="M-24 -10H24L20 28H-20Z" fill="#312E81" stroke="#818CF8" stroke-width="3.5" stroke-linejoin="round"/><path d="M-11 -4V-14A11 11 0 0 1 11 -14V-4" fill="none" stroke="#CBD5E1" stroke-width="3.5" stroke-linecap="round"/><path d="M-9 11L-2 18L10 5" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="30" style="animation:tick 4s ease-out infinite"/></g>
+</g><rect x="4.75" y="4.75" width="94.5" height="94.5" rx="23.25" fill="none" stroke="#312E81" stroke-width="1.5"/>
+</svg>
